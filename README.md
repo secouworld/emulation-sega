@@ -7,6 +7,11 @@
 ## Description
 Ressources et outils de gestion pour les systèmes Sega.
 
+## Ressources disponibles
+
+- [Guide de démarrage](docs/DEMARRER.md) : Flycast pour Dreamcast et limites selon les systèmes.
+- [Ressources et licences](RESSOURCES.md) : références officielles et conditions distinctes des cœurs.
+
 ## Domaines / Métiers / Consoles concernés
 - Master System
 - Mega Drive
@@ -22,7 +27,7 @@ Ressources et outils de gestion pour les systèmes Sega.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide et références disponibles; inventaire et configuration automatiques restent prévus.
 
 ## Classement et suivi
 
@@ -44,5 +49,5 @@ Ressources et outils de gestion pour les systèmes Sega.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Les outils d'inventaire et de configuration automatiques restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md

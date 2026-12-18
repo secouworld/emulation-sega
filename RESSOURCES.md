@@ -15,3 +15,11 @@ Les licences ci-dessous concernent le code du projet cité, pas automatiquement 
 ## Compatibilité et contenus
 
 La référence RetroArch est un frontend, pas une garantie qu’un cœur adapté à chaque console soit inclus ou légalement redistribuable. Vérifier la licence de chaque cœur, et ne pas télécharger ou partager de BIOS, firmware ou jeu sans droits.
+
+## [Flycast](https://github.com/flyinghead/flycast)
+
+- **Utilité :** émulation Dreamcast et de certains systèmes d'arcade; [site officiel lié par le dépôt](https://www.flyca.st/) et [versions GitHub](https://github.com/flyinghead/flycast/releases).
+- **Licence :** GPL version 2 selon le [dépôt du projet](https://github.com/flyinghead/flycast), vérifié le 2026-12-18; les contenus et composants tiers ont leurs propres conditions.
+- **Limites :** la compatibilité et les fichiers requis varient; aucun jeu ni BIOS n'est fourni. Le projet ne couvre pas toutes les consoles Sega.
+
+La [documentation Genesis Plus GX](https://docs.libretro.com/library/genesis_plus_gx/) indique pour ce cœur une licence non commerciale, distincte de celle de RetroArch; il ne doit pas être présenté comme un logiciel libre sans restriction.
