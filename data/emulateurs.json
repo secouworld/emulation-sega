@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "blastem",
+    "nom": "BlastEm",
+    "famille": "Sega",
+    "site": "https://www.retrodev.com/blastem/",
+    "depot": "https://github.com/libretro/blastem",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Mega Drive / Genesis"
+  },
+  {
+    "slug": "flycast",
+    "nom": "Flycast",
+    "famille": "Sega",
+    "site": "https://flycast.github.io/",
+    "depot": "https://github.com/flyinghead/flycast",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Android"
+    ],
+    "systemes": "Dreamcast, NAOMI, Atomiswave"
+  },
+  {
+    "slug": "genesisplusgx",
+    "nom": "Genesis Plus GX",
+    "famille": "Sega",
+    "site": "https://github.com/ekeeke/Genesis-Plus-GX",
+    "depot": "https://github.com/ekeeke/Genesis-Plus-GX",
+    "licence": "Licence personnalisée à usage non commercial (voir le dépôt)",
+    "plateformes": [
+      "via RetroArch (cœur libretro)",
+      "consoles homebrew"
+    ],
+    "systemes": "Master System, Game Gear, Mega Drive, Mega-CD"
+  },
+  {
+    "slug": "mednafen",
+    "nom": "Mednafen",
+    "famille": "Sega",
+    "site": "https://mednafen.github.io/",
+    "depot": "https://mednafen.github.io/",
+    "licence": "GPL-2.0+",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Saturn, Mega Drive, PS1, PC Engine, etc."
+  },
+  {
+    "slug": "ymir",
+    "nom": "Ymir",
+    "famille": "Sega",
+    "site": "https://github.com/StrikerX3/Ymir",
+    "depot": "https://github.com/StrikerX3/Ymir",
+    "licence": "GPL-3.0",
+    "plateformes": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "systemes": "Sega Saturn"
+  }
+]
