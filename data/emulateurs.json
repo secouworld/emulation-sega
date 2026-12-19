@@ -42,6 +42,19 @@
     "systemes": "Master System, Game Gear, Mega Drive, Mega-CD"
   },
   {
+    "slug": "kronos",
+    "nom": "Kronos",
+    "famille": "Sega",
+    "site": "https://github.com/FCare/Kronos",
+    "depot": "https://github.com/FCare/Kronos",
+    "licence": "GPL-2.0",
+    "plateformes": [
+      "Windows",
+      "Linux"
+    ],
+    "systemes": "Sega Saturn / ST-V"
+  },
+  {
     "slug": "mednafen",
     "nom": "Mednafen",
     "famille": "Sega",
